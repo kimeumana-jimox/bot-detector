@@ -1,0 +1,5 @@
+# Exact versions so the project installs the same way on every machine.
+# Phase 2 needs only these three; later phases add scikit-learn, streamlit, plotly.
+pandas==3.1.1
+numpy==2.5.5
+pytest==9.2.0

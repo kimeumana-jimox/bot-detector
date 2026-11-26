@@ -1,0 +1,8 @@
+timestamp,client_ip,http_method,url,status_code,user_agent,label,notes
+not-a-date,198.18.0.1,GET,/,200,Mozilla/5.0,human,x
+2026-01-05T10:00:05Z,198.18.0.1,GET,/search?q=jane@example.com,200,Mozilla/5.0,human,x
+2026-01-05T10:00:06Z,198.18.0.1,BREW,/cart,200,Mozilla/5.0,human,x
+2026-01-05T10:00:07Z,198.18.0.1,get,/account#settings,200,,maybe,x
+2026-01-05T10:00:08Z,,GET,/,200,Mozilla/5.0,bot,x
+2026-01-05T10:00:09Z,198.18.0.1,GET,/,999,Mozilla/5.0,human,x
+2026-01-05T10:00:10Z,198.18.0.1,GET,/,abc,Mozilla/5.0,human,x

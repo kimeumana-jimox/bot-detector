@@ -1,0 +1,14 @@
+# Local-only by default: the dashboard has no login (docs/SECURITY.md).
+[server]
+address = "127.0.0.1"
+maxUploadSize = 50          # MB, matches config.MAX_UPLOAD_MB
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+primaryColor = "#7a1f2b"

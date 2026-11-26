@@ -1,0 +1,7 @@
+timestamp,client_ip,http_method,url,status_code,user_agent,label
+2026-01-05T10:00:00Z,198.18.0.1,GET,/,200,Mozilla/5.0 (Windows NT 10.0),human
+2026-01-05T10:00:12Z,198.18.0.1,GET,/products/12,200,Mozilla/5.0 (Windows NT 10.0),human
+2026-01-05T10:00:40Z,198.18.0.1,post,/login,302,Mozilla/5.0 (Windows NT 10.0),human
+2026-01-05T10:01:00Z,198.18.0.2,GET,/products/1,200,python-requests/2.32.3,bot
+2026-01-05T10:01:01Z,198.18.0.2,GET,/products/2,200,python-requests/2.32.3,bot
+2026-01-05T10:01:02Z,198.18.0.2,GET,/products/3,429,python-requests/2.32.3,bot

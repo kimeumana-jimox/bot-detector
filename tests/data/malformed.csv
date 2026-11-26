@@ -1,0 +1,3 @@
+timestamp,client_ip,http_method,url,status_code,user_agent
+2026-01-05T10:00:00Z,198.18.0.1,GET,/,200,Mozilla/5.0
+2026-01-05T10:00:05Z,198.18.0.1,GET,/a,200,Mozilla/5.0,extra,fields,here

@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environment
+.venv/
+
+# Data: large or downloaded files stay out of Git (see docs/DATASET.md).
+# Only the small synthetic sample in data/sample/ is committed.
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Trained models are rebuilt with train_model.py
+models/*.joblib
+models/*.sha256
+
+# Secrets and local settings
+.env
+*.local
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Outputs that hold per-session data stay local; the evaluation summary is committed.
+reports/predictions.csv
+reports/analyst_feedback.csv

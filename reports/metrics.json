@@ -1,0 +1,533 @@
+{
+  "held_out_test": {
+    "baseline_always_human": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "false_positive_rate": 0.0,
+      "accuracy": 0.7278,
+      "confusion": {
+        "tn": 722,
+        "fp": 0,
+        "fn": 270,
+        "tp": 0
+      }
+    },
+    "baseline_user_agent_rule": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6667,
+      "false_positive_rate": 0.0,
+      "accuracy": 0.8639,
+      "confusion": {
+        "tn": 722,
+        "fp": 0,
+        "fn": 135,
+        "tp": 135
+      },
+      "detected_by_type": {
+        "crawler": 1.0,
+        "credential_stuffer": 0.0,
+        "evasive_bot": 0.0,
+        "human": 0.0,
+        "scraper": 1.0,
+        "vuln_scanner": 0.36
+      }
+    },
+    "logistic_regression": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positive_rate": 0.0,
+      "accuracy": 1.0,
+      "confusion": {
+        "tn": 722,
+        "fp": 0,
+        "fn": 0,
+        "tp": 270
+      },
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "threshold": 0.5045,
+      "detected_by_type": {
+        "crawler": 1.0,
+        "credential_stuffer": 1.0,
+        "evasive_bot": 1.0,
+        "human": 0.0,
+        "scraper": 1.0,
+        "vuln_scanner": 1.0
+      }
+    },
+    "random_forest": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positive_rate": 0.0,
+      "accuracy": 1.0,
+      "confusion": {
+        "tn": 722,
+        "fp": 0,
+        "fn": 0,
+        "tp": 270
+      },
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "threshold": 0.3168,
+      "detected_by_type": {
+        "crawler": 1.0,
+        "credential_stuffer": 1.0,
+        "evasive_bot": 1.0,
+        "human": 0.0,
+        "scraper": 1.0,
+        "vuln_scanner": 1.0
+      }
+    },
+    "isolation_forest": {
+      "precision": 0.8889,
+      "recall": 0.2667,
+      "f1": 0.4103,
+      "false_positive_rate": 0.0125,
+      "accuracy": 0.7913,
+      "confusion": {
+        "tn": 713,
+        "fp": 9,
+        "fn": 198,
+        "tp": 72
+      },
+      "roc_auc": 0.9449,
+      "pr_auc": 0.8376,
+      "detected_by_type": {
+        "crawler": 0.0,
+        "credential_stuffer": 1.0,
+        "evasive_bot": 0.0,
+        "human": 0.0125,
+        "scraper": 0.0,
+        "vuln_scanner": 1.0
+      }
+    },
+    "engine_bot_verdict": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positive_rate": 0.0,
+      "accuracy": 1.0,
+      "confusion": {
+        "tn": 722,
+        "fp": 0,
+        "fn": 0,
+        "tp": 270
+      },
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "detected_by_type": {
+        "crawler": 1.0,
+        "credential_stuffer": 1.0,
+        "evasive_bot": 1.0,
+        "human": 0.0,
+        "scraper": 1.0,
+        "vuln_scanner": 1.0
+      }
+    },
+    "engine_bot_or_suspicious": {
+      "precision": 0.9574,
+      "recall": 1.0,
+      "f1": 0.9783,
+      "false_positive_rate": 0.0166,
+      "accuracy": 0.9879,
+      "confusion": {
+        "tn": 710,
+        "fp": 12,
+        "fn": 0,
+        "tp": 270
+      },
+      "detected_by_type": {
+        "crawler": 1.0,
+        "credential_stuffer": 1.0,
+        "evasive_bot": 1.0,
+        "human": 0.0166,
+        "scraper": 1.0,
+        "vuln_scanner": 1.0
+      }
+    },
+    "engine_verdicts_by_type": {
+      "crawler": {
+        "Bot": 59
+      },
+      "credential_stuffer": {
+        "Bot": 47
+      },
+      "evasive_bot": {
+        "Bot": 72
+      },
+      "human": {
+        "Human": 710,
+        "Suspicious": 12
+      },
+      "scraper": {
+        "Bot": 67
+      },
+      "vuln_scanner": {
+        "Bot": 25
+      }
+    },
+    "sessions": 992
+  },
+  "fresh_data": {
+    "baseline_always_human": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "false_positive_rate": 0.0,
+      "accuracy": 0.7595,
+      "confusion": {
+        "tn": 1519,
+        "fp": 0,
+        "fn": 481,
+        "tp": 0
+      }
+    },
+    "baseline_user_agent_rule": {
+      "precision": 1.0,
+      "recall": 0.4844,
+      "f1": 0.6527,
+      "false_positive_rate": 0.0,
+      "accuracy": 0.876,
+      "confusion": {
+        "tn": 1519,
+        "fp": 0,
+        "fn": 248,
+        "tp": 233
+      },
+      "detected_by_type": {
+        "crawler": 1.0,
+        "credential_stuffer": 0.0,
+        "evasive_bot": 0.0,
+        "human": 0.0,
+        "scraper": 1.0,
+        "vuln_scanner": 0.3134
+      }
+    },
+    "logistic_regression": {
+      "precision": 0.9979,
+      "recall": 1.0,
+      "f1": 0.999,
+      "false_positive_rate": 0.0007,
+      "accuracy": 0.9995,
+      "confusion": {
+        "tn": 1518,
+        "fp": 1,
+        "fn": 0,
+        "tp": 481
+      },
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "threshold": 0.5045,
+      "detected_by_type": {
+        "crawler": 1.0,
+        "credential_stuffer": 1.0,
+        "evasive_bot": 1.0,
+        "human": 0.0007,
+        "scraper": 1.0,
+        "vuln_scanner": 1.0
+      }
+    },
+    "random_forest": {
+      "precision": 0.9979,
+      "recall": 1.0,
+      "f1": 0.999,
+      "false_positive_rate": 0.0007,
+      "accuracy": 0.9995,
+      "confusion": {
+        "tn": 1518,
+        "fp": 1,
+        "fn": 0,
+        "tp": 481
+      },
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "threshold": 0.3168,
+      "detected_by_type": {
+        "crawler": 1.0,
+        "credential_stuffer": 1.0,
+        "evasive_bot": 1.0,
+        "human": 0.0007,
+        "scraper": 1.0,
+        "vuln_scanner": 1.0
+      }
+    },
+    "isolation_forest": {
+      "precision": 0.8854,
+      "recall": 0.289,
+      "f1": 0.4357,
+      "false_positive_rate": 0.0118,
+      "accuracy": 0.82,
+      "confusion": {
+        "tn": 1501,
+        "fp": 18,
+        "fn": 342,
+        "tp": 139
+      },
+      "roc_auc": 0.9487,
+      "pr_auc": 0.8232,
+      "detected_by_type": {
+        "crawler": 0.0,
+        "credential_stuffer": 1.0,
+        "evasive_bot": 0.0,
+        "human": 0.0118,
+        "scraper": 0.0,
+        "vuln_scanner": 1.0
+      }
+    },
+    "engine_bot_verdict": {
+      "precision": 0.9979,
+      "recall": 1.0,
+      "f1": 0.999,
+      "false_positive_rate": 0.0007,
+      "accuracy": 0.9995,
+      "confusion": {
+        "tn": 1518,
+        "fp": 1,
+        "fn": 0,
+        "tp": 481
+      },
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "detected_by_type": {
+        "crawler": 1.0,
+        "credential_stuffer": 1.0,
+        "evasive_bot": 1.0,
+        "human": 0.0007,
+        "scraper": 1.0,
+        "vuln_scanner": 1.0
+      }
+    },
+    "engine_bot_or_suspicious": {
+      "precision": 0.9525,
+      "recall": 1.0,
+      "f1": 0.9757,
+      "false_positive_rate": 0.0158,
+      "accuracy": 0.988,
+      "confusion": {
+        "tn": 1495,
+        "fp": 24,
+        "fn": 0,
+        "tp": 481
+      },
+      "detected_by_type": {
+        "crawler": 1.0,
+        "credential_stuffer": 1.0,
+        "evasive_bot": 1.0,
+        "human": 0.0158,
+        "scraper": 1.0,
+        "vuln_scanner": 1.0
+      }
+    },
+    "engine_verdicts_by_type": {
+      "crawler": {
+        "Bot": 108
+      },
+      "credential_stuffer": {
+        "Bot": 72
+      },
+      "evasive_bot": {
+        "Bot": 130
+      },
+      "human": {
+        "Human": 1495,
+        "Suspicious": 23,
+        "Bot": 1
+      },
+      "scraper": {
+        "Bot": 104
+      },
+      "vuln_scanner": {
+        "Bot": 67
+      }
+    },
+    "sessions": 2000
+  },
+  "stress_test": {
+    "baseline_always_human": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "false_positive_rate": 0.0,
+      "accuracy": 0.679,
+      "confusion": {
+        "tn": 1358,
+        "fp": 0,
+        "fn": 642,
+        "tp": 0
+      }
+    },
+    "baseline_user_agent_rule": {
+      "precision": 1.0,
+      "recall": 0.3209,
+      "f1": 0.4858,
+      "false_positive_rate": 0.0,
+      "accuracy": 0.782,
+      "confusion": {
+        "tn": 1358,
+        "fp": 0,
+        "fn": 436,
+        "tp": 206
+      },
+      "detected_by_type": {
+        "crawler": 1.0,
+        "credential_stuffer": 0.0,
+        "evasive_bot": 0.0,
+        "human": 0.0,
+        "scraper": 1.0,
+        "stealth_bot": 0.0,
+        "vuln_scanner": 0.2742
+      }
+    },
+    "logistic_regression": {
+      "precision": 1.0,
+      "recall": 0.9143,
+      "f1": 0.9552,
+      "false_positive_rate": 0.0,
+      "accuracy": 0.9725,
+      "confusion": {
+        "tn": 1358,
+        "fp": 0,
+        "fn": 55,
+        "tp": 587
+      },
+      "roc_auc": 0.9999,
+      "pr_auc": 0.9998,
+      "threshold": 0.5045,
+      "detected_by_type": {
+        "crawler": 1.0,
+        "credential_stuffer": 1.0,
+        "evasive_bot": 1.0,
+        "human": 0.0,
+        "scraper": 1.0,
+        "stealth_bot": 0.7165,
+        "vuln_scanner": 1.0
+      }
+    },
+    "random_forest": {
+      "precision": 1.0,
+      "recall": 0.9408,
+      "f1": 0.9695,
+      "false_positive_rate": 0.0,
+      "accuracy": 0.981,
+      "confusion": {
+        "tn": 1358,
+        "fp": 0,
+        "fn": 38,
+        "tp": 604
+      },
+      "roc_auc": 0.9999,
+      "pr_auc": 0.9998,
+      "threshold": 0.3168,
+      "detected_by_type": {
+        "crawler": 1.0,
+        "credential_stuffer": 1.0,
+        "evasive_bot": 1.0,
+        "human": 0.0,
+        "scraper": 1.0,
+        "stealth_bot": 0.8041,
+        "vuln_scanner": 1.0
+      }
+    },
+    "isolation_forest": {
+      "precision": 0.8289,
+      "recall": 0.1963,
+      "f1": 0.3174,
+      "false_positive_rate": 0.0191,
+      "accuracy": 0.729,
+      "confusion": {
+        "tn": 1332,
+        "fp": 26,
+        "fn": 516,
+        "tp": 126
+      },
+      "roc_auc": 0.9164,
+      "pr_auc": 0.7862,
+      "detected_by_type": {
+        "crawler": 0.0,
+        "credential_stuffer": 1.0,
+        "evasive_bot": 0.0,
+        "human": 0.0191,
+        "scraper": 0.0,
+        "stealth_bot": 0.0,
+        "vuln_scanner": 1.0
+      }
+    },
+    "engine_bot_verdict": {
+      "precision": 1.0,
+      "recall": 0.9408,
+      "f1": 0.9695,
+      "false_positive_rate": 0.0,
+      "accuracy": 0.981,
+      "confusion": {
+        "tn": 1358,
+        "fp": 0,
+        "fn": 38,
+        "tp": 604
+      },
+      "roc_auc": 0.9999,
+      "pr_auc": 0.9998,
+      "detected_by_type": {
+        "crawler": 1.0,
+        "credential_stuffer": 1.0,
+        "evasive_bot": 1.0,
+        "human": 0.0,
+        "scraper": 1.0,
+        "stealth_bot": 0.8041,
+        "vuln_scanner": 1.0
+      }
+    },
+    "engine_bot_or_suspicious": {
+      "precision": 0.9547,
+      "recall": 0.9844,
+      "f1": 0.9693,
+      "false_positive_rate": 0.0221,
+      "accuracy": 0.98,
+      "confusion": {
+        "tn": 1328,
+        "fp": 30,
+        "fn": 10,
+        "tp": 632
+      },
+      "detected_by_type": {
+        "crawler": 1.0,
+        "credential_stuffer": 1.0,
+        "evasive_bot": 1.0,
+        "human": 0.0221,
+        "scraper": 1.0,
+        "stealth_bot": 0.9485,
+        "vuln_scanner": 1.0
+      }
+    },
+    "engine_verdicts_by_type": {
+      "crawler": {
+        "Bot": 95
+      },
+      "credential_stuffer": {
+        "Bot": 64
+      },
+      "evasive_bot": {
+        "Bot": 133
+      },
+      "human": {
+        "Human": 1328,
+        "Suspicious": 30
+      },
+      "scraper": {
+        "Bot": 94
+      },
+      "stealth_bot": {
+        "Bot": 156,
+        "Suspicious": 28,
+        "Human": 10
+      },
+      "vuln_scanner": {
+        "Bot": 62
+      }
+    },
+    "sessions": 2000
+  }
+}
